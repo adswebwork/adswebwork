@@ -1,6 +1,6 @@
 <h1 align="center">Andre D. Spencer</h1>
 
-<p align="center"><strong>Call me Spence.</strong> Senior Full-Stack Engineer · React · TypeScript · Python/FastAPI · AI-assisted engineering</p>
+<p align="center"><strong>Call me Spence.</strong> Senior Frontend Engineer (Full-Stack) | React, TypeScript, Next.js | AI-assisted delivery</p>
 
 <p align="center">
   <sub>19 years shipping production web apps, incl. Wawa and Chase Ultimate Rewards · Alpharetta, GA · fully remote · U.S. citizen</sub>
